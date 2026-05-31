@@ -1,0 +1,19 @@
+# Ambiente
+.env
+*.env
+
+# Docker volumes
+docker/mysql/data/
+
+# PHP
+backend/vendor/
+
+# Node / React
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
+
+# Sistema
+.DS_Store
+Thumbs.db
